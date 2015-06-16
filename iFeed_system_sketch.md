@@ -4,7 +4,7 @@
 
 A description of the different parts of the system sketch below will be added later.
 
-[overwiew.png]
+![](overwiew.png)
 
 Terminology Server -> iFeed Service: Web-Service call from iFeed Service to get terminology. The result is cached in the db. Fetch occurs regularly (started with a activating thread), old data is cleared.
 
