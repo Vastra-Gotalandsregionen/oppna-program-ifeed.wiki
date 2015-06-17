@@ -5,7 +5,7 @@ A description of the different parts of the system sketch below will be added la
 ![](overwiew.png)
 
 ## Liferay-Portlet (portlet)
-(portlet - the name of the module inside the code, minus prefixing 'iFeed-'). This system is a GUI for ifeed-administrators, creators and editors of the feeds themselves. It acquires data from LDAP-databases to get information about organizations and users to have as search arguments when accessing the Solr index. 
+This system is a GUI for ifeed-administrators, creators and editors of the feeds themselves. It acquires data from LDAP-databases to get information about organizations and users to have as search arguments when accessing the Solr index. 
 Terminology from the Apelon server is fetched according to a schema-time interval. This is stored inside the db, besides the data that the feeds consists of. 
 
 ## Integration Service (intsvc)
