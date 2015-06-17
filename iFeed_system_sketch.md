@@ -1,21 +1,18 @@
-#summary iFeed system sketch
-
 # iFeed system sketch
 
 A description of the different parts of the system sketch below will be added later.
 
 ![](overwiew.png)
 
-Terminology Server -> iFeed Service: Web-Service call from iFeed Service to get terminology. The result is cached in the db. Fetch occurs regularly (started with a activating thread), old data is cleared.
+## Liferay-Portlet (portlet)
+(portlet - the name of the module inside the code, minus prefixing 'iFeed-'). This system is a GUI for ifeed-administrators, creators and editors of the feeds themselves. It acquires data from LDAP-databases to get information about organizations and users to have as search arguments when accessing the Solr index. 
+Terminology from the Apelon server is fetched according to a schema-time interval. This is stored inside the db, besides the data that the feeds consists of. 
 
-iFeed Manager -> iFeed Service: User logs into portal and adds/edit a feed containing document metadata. Adds filter constraints to get a subsets of hits from the original feed.
+## Integration Service (intsvc)
+Gets search hits from the solr-server by converting the feeds to solr-syntax-queries and then providing the answer as Atom/Rss, Json/Jsonp. 
 
-iFeed Service -> iFeed Server: The filtered feed from previous step is used to show a list of documents.
+## Web-display (web)
+Is a basic view of the solr-result for a feed.
 
-iFeed Server(Web App) -> CMS: The CMS gets updates of its feed from the iFeed Server and then stores/displays it to its users.
-
-iFeed Service -> Push Server: Fetching of feed of the latest changes. It is used by iFeed Manager to show how filter options affects the resulting stream of data to the user.
-
-Search Server -> iFeed Service: Solr 'pings' to inform iFeed Service that it has an updated version of its document-metadata-feed.
-
-Document Store -> Search Server: Alfresco informs solr that new documents needs to be added to the index that it keeps.
+## Web-Script (web-script)
+A JavaScript that clients can use to load xsite, Ajax lists to display on their pages.
