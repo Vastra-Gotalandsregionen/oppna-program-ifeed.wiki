@@ -1,7 +1,5 @@
 # iFeed system sketch
 
-A description of the different parts of the system sketch below will be added later.
-
 ![](overwiew.png)
 
 ## Liferay-Portlet (portlet)
