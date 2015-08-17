@@ -1,10 +1,9 @@
-#summary What problem does iFeed solve.
 
-#Problem#
+#Problem
 VGR uses a centralized document repository from which documents only can be retrieved based on the meta data that they carry. How should common non-technical users within the VGR organization be able to find the documents they need?
 
 
-#Solution#
+#Solution
 Two services are used within VGR to solve the problem, Hitta and iFeed. Both solutions depend on an up to date search index with the documents and their meta data. However, the same index is not used for the two solutions as the update frequency and the scope differ between the two solutions.
 
 The two services are complimentary and one is based on a pull approach and one is based on push.

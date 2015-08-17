@@ -1,6 +1,5 @@
-#summary How to run project software on a development computer.
 
-# Configure local dev. version of application
+# Configure local dev. version of application 
 
 Check out hidden material from internal svn. Look at the config.properties.dev file. Rename it to config.properties and place it at your (home-dir)/.iFeed/config.properties. 
 
@@ -15,7 +14,7 @@ One way of setting the env-prop is to edit the file (LIFE_RAY_HOME)/(TOMCAT_HOME
 <code>
 if exist "%CATALINA_HOME%/jre1.6.0_21/win" (
 	if not "%JAVA_HOME%" ## "" (
-		set JAVA_HOME#
+		set JAVA_HOME
 	)
 
 	set "JRE_HOME#%CATALINA_HOME%/jre1.6.0_21/win"
