@@ -1,4 +1,6 @@
 
+
+
 #Problem
 VGR uses a centralized document repository from which documents only can be retrieved based on the meta data that they carry. How should common non-technical users within the VGR organization be able to find the documents they need?
 
